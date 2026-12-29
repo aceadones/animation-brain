@@ -1,0 +1,9 @@
+{
+  "name": "animation-brain",
+  "version": "1.0.0",
+  "description": "Say a correction on an animation once, and Claude applies the idea behind it to every new video. Lessons live in an Obsidian vault.",
+  "author": { "name": "NextLayer Labs" },
+  "homepage": "https://github.com/aceadones/animation-brain",
+  "repository": "https://github.com/aceadones/animation-brain",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "animation-brain",
+  "owner": { "name": "NextLayer Labs" },
+  "description": "A Claude skill that learns from feedback on animations",
+  "plugins": [
+    {
+      "name": "animation-brain",
+      "source": "./",
+      "description": "Say a correction on an animation once, and Claude applies the idea behind it to every new video."
+    }
+  ]
+}

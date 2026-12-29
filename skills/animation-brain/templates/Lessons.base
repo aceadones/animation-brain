@@ -1,0 +1,32 @@
+filters:
+  and:
+    - file.inFolder("Lessons")
+properties:
+  note.when:
+    displayName: When it matters
+  note.times:
+    displayName: Times said
+  note.last_seen:
+    displayName: Last said
+  note.kind:
+    displayName: Kind
+views:
+  - type: table
+    name: Active lessons
+    filters:
+      and:
+        - 'status == "active"'
+    order:
+      - file.name
+      - note.when
+      - note.times
+      - note.last_seen
+      - note.kind
+  - type: table
+    name: Resting
+    filters:
+      and:
+        - 'status == "resting"'
+    order:
+      - file.name
+      - note.last_seen
